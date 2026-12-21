@@ -1,0 +1,8 @@
+{
+  "name": "carrello-unico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Carrello Unico - lista della spesa personale (PWA). I dati restano sul dispositivo.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
