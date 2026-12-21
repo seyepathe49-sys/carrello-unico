@@ -1,8 +1,11 @@
 node_modules
+dist
 tools
 behance.html
 ref1.jpg
 __pycache__
-public/icons/*.png
-public/fonts/*.woff2
 logo/logo-original.jpg
+*.local
+.DS_Store
+*.tsbuildinfo
+dist
