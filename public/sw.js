@@ -1,4 +1,4 @@
-const VERSION = 'cu-v8'
+const VERSION = 'cu-v9'
 const SHELL = [
   '/',
   '/manifest.webmanifest',
